@@ -1,0 +1,61 @@
+name: Bug report / Zgłoszenie błędu
+description: Something in Hetman does not work as expected. / Coś w Hetmanie nie działa tak, jak powinno.
+title: '[Bug] '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Hetman! Please write in English or Polish.
+        Dziękujemy za testowanie Hetmana! Pisz po polsku albo po angielsku.
+
+        **Do not paste personal data** (e-mail, real name, file paths with your Windows user name).
+        **Nie wklejaj danych prywatnych** (e-mail, imię i nazwisko, ścieżki z nazwą użytkownika Windows).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / Co się stało?
+      description: What did you expect, and what happened instead? / Co miało się stać, a co się stało zamiast tego?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Jak to powtórzyć
+      description: The app fills in your last actions (screens, actions, errors). Add what you clicked if it helps. / Aplikacja wpisuje ostatnie kroki (ekrany, akcje, błędy). Dopisz, co było klikane, jeśli to pomoże.
+      placeholder: |
+        1. Open ... / Otwórz ...
+        2. Click ... / Kliknij ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where? / Gdzie?
+      description: Screen or module, e.g. Replay Lab, match briefing, installer. Filled in by the app. / Ekran lub moduł, np. Laboratorium powtórek, briefing, instalator. Wypełnia aplikacja.
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version / Wersja aplikacji
+      description: Filled in by the "Report a bug" button; otherwise see the top bar (v0.x.y). / Wypełnia przycisk „Zgłoś błąd”; inaczej zobacz górny pasek (v0.x.y).
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows version / Wersja Windows
+      placeholder: Windows 11 (build 26100)
+  - type: textarea
+    id: environment
+    attributes:
+      label: Technical details / Szczegóły techniczne
+      description: Filled in by the app. / Wypełnia aplikacja.
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / Zrzuty ekranu
+      description: Drag images here. Hide anything you do not want to share. / Przeciągnij obrazki tutaj. Zasłoń to, czego nie chcesz pokazywać.
