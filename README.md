@@ -34,7 +34,7 @@ mogą go oznaczyć (dla wersji 0.2.0 jeden silnik na VirusTotal, Trapmine,
 niepodpisanych programów.
 
 Sprawdź, czy masz ten sam plik co my: w PowerShellu uruchom
-`Get-FileHash .\\Hetman_0.2.0_x64-setup.exe` i porównaj wynik z sumą poniżej.
+`Get-FileHash .\Hetman_0.2.0_x64-setup.exe` i porównaj wynik z sumą poniżej.
 Pełny wynik skanu: [VirusTotal](https://www.virustotal.com/gui/file/47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592).
 
 | Wersja | SHA-256 |
@@ -114,7 +114,7 @@ VirusTotal, Trapmine, "Malicious.moderate.ml.score"; all others clean). This
 is common for new, unsigned programs.
 
 Check that you have the same file as we do: in PowerShell run
-`Get-FileHash .\\Hetman_0.2.0_x64-setup.exe` and compare the result with the
+`Get-FileHash .\Hetman_0.2.0_x64-setup.exe` and compare the result with the
 hash below. Full scan result: [VirusTotal](https://www.virustotal.com/gui/file/47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592).
 
 | Version | SHA-256 |
