@@ -25,6 +25,22 @@ To jest **wersja testowa**. Mogą się zdarzać błędy, właśnie po to są tes
 3. Instalacja nie wymaga uprawnień administratora. Hetmana uruchomisz z menu
    Start.
 
+### Ostrzeżenia Windows i antywirusów
+
+Instalator nie jest jeszcze podpisany certyfikatem, więc Windows SmartScreen
+pokazuje ostrzeżenie, a pojedyncze antywirusy oparte na uczeniu maszynowym
+mogą go oznaczyć (dla wersji 0.2.0 jeden silnik na VirusTotal, Trapmine,
+„Malicious.moderate.ml.score”, pozostałe czysto). To typowe dla nowych,
+niepodpisanych programów.
+
+Sprawdź, czy masz ten sam plik co my: w PowerShellu uruchom
+`Get-FileHash .\\Hetman_0.2.0_x64-setup.exe` i porównaj wynik z sumą poniżej.
+Pełny wynik skanu: [VirusTotal](https://www.virustotal.com/gui/file/47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592).
+
+| Wersja | SHA-256 |
+|---|---|
+| 0.2.0 | `47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592` |
+
 Odinstalowanie: Ustawienia Windows → Aplikacje → Hetman → Odinstaluj.
 
 ### Co sprawdzić
@@ -89,6 +105,21 @@ This is a **test build**. Expect bugs; that is what testing is for.
 2. Run the installer. Windows may show "Windows protected your PC" because
    the installer is not signed yet. Click **More info → Run anyway**.
 3. No administrator rights are needed. Start Hetman from the Start menu.
+
+### Windows and antivirus warnings
+
+The installer is not code-signed yet, so Windows SmartScreen warns, and a
+few machine-learning antivirus engines may flag it (for 0.2.0, one engine on
+VirusTotal, Trapmine, "Malicious.moderate.ml.score"; all others clean). This
+is common for new, unsigned programs.
+
+Check that you have the same file as we do: in PowerShell run
+`Get-FileHash .\\Hetman_0.2.0_x64-setup.exe` and compare the result with the
+hash below. Full scan result: [VirusTotal](https://www.virustotal.com/gui/file/47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592).
+
+| Version | SHA-256 |
+|---|---|
+| 0.2.0 | `47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592` |
 
 Uninstall: Windows Settings → Apps → Hetman → Uninstall.
 
