@@ -24,21 +24,25 @@ To jest **wersja testowa**. Mogą się zdarzać błędy, właśnie po to są tes
    informacji → Uruchom mimo to**.
 3. Instalacja nie wymaga uprawnień administratora. Hetmana uruchomisz z menu
    Start.
+4. Jeśli masz starą wersję pod nazwą **AOE4 COMMAND**, instalator zaproponuje
+   jej odinstalowanie, a potem zapyta, czy usunąć jej dane (domyślnie **Nie**:
+   Hetman używa tych samych danych i je zachowa).
 
 ### Ostrzeżenia Windows i antywirusów
 
 Instalator nie jest jeszcze podpisany certyfikatem, więc Windows SmartScreen
 pokazuje ostrzeżenie, a pojedyncze antywirusy oparte na uczeniu maszynowym
-mogą go oznaczyć (dla wersji 0.2.0 jeden silnik na VirusTotal, Trapmine,
+mogą go oznaczyć (dla wersji 0.2.0 był to jeden silnik na VirusTotal, Trapmine,
 „Malicious.moderate.ml.score”, pozostałe czysto). To typowe dla nowych,
 niepodpisanych programów.
 
 Sprawdź, czy masz ten sam plik co my: w PowerShellu uruchom
-`Get-FileHash .\Hetman_0.2.0_x64-setup.exe` i porównaj wynik z sumą poniżej.
-Pełny wynik skanu: [VirusTotal](https://www.virustotal.com/gui/file/47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592).
+`Get-FileHash .\Hetman_0.2.1_x64-setup.exe` i porównaj wynik z sumą poniżej.
+Pełny wynik skanu: [VirusTotal](https://www.virustotal.com/gui/file/924703894674110f9f9ec1a0de1dab2cd8b6c65e8c4513f9b04c26d2e244708f).
 
 | Wersja | SHA-256 |
 |---|---|
+| 0.2.1 | `924703894674110f9f9ec1a0de1dab2cd8b6c65e8c4513f9b04c26d2e244708f` |
 | 0.2.0 | `47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592` |
 
 Odinstalowanie: Ustawienia Windows → Aplikacje → Hetman → Odinstaluj.
@@ -105,20 +109,24 @@ This is a **test build**. Expect bugs; that is what testing is for.
 2. Run the installer. Windows may show "Windows protected your PC" because
    the installer is not signed yet. Click **More info → Run anyway**.
 3. No administrator rights are needed. Start Hetman from the Start menu.
+4. If you have the old version named **AOE4 COMMAND**, the installer offers to
+   uninstall it and then asks whether to delete its data (default **No**:
+   Hetman uses the same data and keeps it).
 
 ### Windows and antivirus warnings
 
 The installer is not code-signed yet, so Windows SmartScreen warns, and a
-few machine-learning antivirus engines may flag it (for 0.2.0, one engine on
+few machine-learning antivirus engines may flag it (for 0.2.0 it was one engine on
 VirusTotal, Trapmine, "Malicious.moderate.ml.score"; all others clean). This
 is common for new, unsigned programs.
 
 Check that you have the same file as we do: in PowerShell run
-`Get-FileHash .\Hetman_0.2.0_x64-setup.exe` and compare the result with the
-hash below. Full scan result: [VirusTotal](https://www.virustotal.com/gui/file/47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592).
+`Get-FileHash .\Hetman_0.2.1_x64-setup.exe` and compare the result with the
+hash below. Full scan result: [VirusTotal](https://www.virustotal.com/gui/file/924703894674110f9f9ec1a0de1dab2cd8b6c65e8c4513f9b04c26d2e244708f).
 
 | Version | SHA-256 |
 |---|---|
+| 0.2.1 | `924703894674110f9f9ec1a0de1dab2cd8b6c65e8c4513f9b04c26d2e244708f` |
 | 0.2.0 | `47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592` |
 
 Uninstall: Windows Settings → Apps → Hetman → Uninstall.
