@@ -38,11 +38,11 @@ niepodpisanych programów.
 
 Sprawdź, czy masz ten sam plik co my: w PowerShellu uruchom
 `Get-FileHash .\Hetman_0.2.1_x64-setup.exe` i porównaj wynik z sumą poniżej.
-Pełny wynik skanu: [VirusTotal](https://www.virustotal.com/gui/file/924703894674110f9f9ec1a0de1dab2cd8b6c65e8c4513f9b04c26d2e244708f).
+Pełny wynik skanu: [VirusTotal](https://www.virustotal.com/gui/file/4d26dcbca3703e2771f0d13faab29e78bd3be1741d868db278cc0e1088c84c6f).
 
 | Wersja | SHA-256 |
 |---|---|
-| 0.2.1 | `924703894674110f9f9ec1a0de1dab2cd8b6c65e8c4513f9b04c26d2e244708f` |
+| 0.2.1 | `4d26dcbca3703e2771f0d13faab29e78bd3be1741d868db278cc0e1088c84c6f` |
 | 0.2.0 | `47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592` |
 
 Odinstalowanie: Ustawienia Windows → Aplikacje → Hetman → Odinstaluj.
@@ -122,11 +122,11 @@ is common for new, unsigned programs.
 
 Check that you have the same file as we do: in PowerShell run
 `Get-FileHash .\Hetman_0.2.1_x64-setup.exe` and compare the result with the
-hash below. Full scan result: [VirusTotal](https://www.virustotal.com/gui/file/924703894674110f9f9ec1a0de1dab2cd8b6c65e8c4513f9b04c26d2e244708f).
+hash below. Full scan result: [VirusTotal](https://www.virustotal.com/gui/file/4d26dcbca3703e2771f0d13faab29e78bd3be1741d868db278cc0e1088c84c6f).
 
 | Version | SHA-256 |
 |---|---|
-| 0.2.1 | `924703894674110f9f9ec1a0de1dab2cd8b6c65e8c4513f9b04c26d2e244708f` |
+| 0.2.1 | `4d26dcbca3703e2771f0d13faab29e78bd3be1741d868db278cc0e1088c84c6f` |
 | 0.2.0 | `47fbfebcf03435fd93621b87ba4032b9df5af267e838e0218816789be48b5592` |
 
 Uninstall: Windows Settings → Apps → Hetman → Uninstall.
