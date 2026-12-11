@@ -48,15 +48,19 @@ Najbardziej przydadzą się te rzeczy:
 Hetman niczego nie zmienia w grze i nie czyta jej pamięci: korzysta tylko z
 publicznego API AoE4 World, plików powtórek i dziennika gry.
 
-### Jak zgłosić błąd
+### Jak zgłosić błąd albo pomysł
 
-**Najprościej z aplikacji:** kliknij **Zgłoś błąd** na górnym pasku, opisz, co
-się stało, i kliknij **Otwórz zgłoszenie na GitHubie**. Wersja aplikacji,
-Windows, ekran i ostatnie kroki dołączą się same (bez nazw graczy i ścieżek
-plików). W przeglądarce sprawdź zgłoszenie i kliknij **Submit new issue**.
+**Z aplikacji:** kliknij **Błąd lub pomysł** na górnym pasku, wybierz **Błąd**
+albo **Propozycja**, opisz sprawę i kliknij **Wyślij zgłoszenie**. Konto GitHub
+nie jest potrzebne. Przy błędzie wersja aplikacji, Windows, ekran i ostatnie
+kroki dołączą się same (bez nazw graczy i ścieżek plików); przy propozycji
+tylko wersja aplikacji. Zgłoszenie pojawi się w zakładce **Issues** tego
+repozytorium.
 
-Potrzebne jest darmowe konto GitHub. Bez konta opisz błąd na Discordzie,
-najlepiej ze zrzutem ekranu i wersją aplikacji (widać ją na górnym pasku).
+Jeśli wysyłka się nie uda, okno zaproponuje otwarcie zgłoszenia w
+przeglądarce (wtedy potrzebne jest darmowe konto GitHub). Możesz też opisać
+błąd na Discordzie, najlepiej ze zrzutem ekranu i wersją aplikacji (widać ją
+na górnym pasku).
 
 Jeśli aplikacja w ogóle się nie uruchamia, załóż zgłoszenie ręcznie:
 [Issues → New issue](../../issues/new/choose).
@@ -106,16 +110,19 @@ Uninstall: Windows Settings → Apps → Hetman → Uninstall.
 Hetman changes nothing in the game and does not read its memory: it uses
 only the public AoE4 World API, replay files and the game's log.
 
-### How to report a bug
+### How to report a bug or suggest an idea
 
-**Easiest from the app:** click **Report a bug** in the top bar, describe what
-happened and click **Open report on GitHub**. The app version, Windows
-version, screen and recent actions are attached automatically (no player
-names or file paths). Check the report in your browser and click **Submit new
-issue**.
+**From the app:** click **Bug or idea** in the top bar, choose **Bug** or
+**Suggestion**, describe it and click **Send report**. No GitHub account is
+needed. For a bug, the app version, Windows version, screen and recent
+actions are attached automatically (no player names or file paths); for a
+suggestion, only the app version. The report appears under **Issues** in
+this repository.
 
-You need a free GitHub account. Without one, describe the bug on Discord,
-ideally with a screenshot and the app version (shown in the top bar).
+If sending fails, the dialog offers to open the report in your browser (a
+free GitHub account is needed then). You can also describe the bug on
+Discord, ideally with a screenshot and the app version (shown in the top
+bar).
 
 If the app does not start at all, open an issue by hand:
 [Issues → New issue](../../issues/new/choose).

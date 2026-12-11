@@ -1,0 +1,22 @@
+name: Suggestion / Propozycja
+description: An idea to make Hetman better. / Pomysł, jak ulepszyć Hetmana.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Please write in English or Polish.
+        Dzięki za pomysł! Pisz po polsku albo po angielsku.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your suggestion / Twoja propozycja
+      description: What would you like, and how would it help you? / Co chcesz dodać lub zmienić i jak by Ci to pomogło?
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version / Wersja aplikacji
+      description: Filled in by the app. / Wypełnia aplikacja.
